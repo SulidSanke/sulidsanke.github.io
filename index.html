@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MaciejH — portfolio</title>
+  <meta name="description" content="Portfolio MaciejH: GB Label Maker, PlayLink Patcher i sprzęt muzyczny.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+
+  <header class="top">
+    <a class="brand" href="#gora">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span id="brand-name">MaciejH</span>
+    </a>
+    <nav class="nav" aria-label="Sekcje">
+      <a href="#oprogramowanie">Oprogramowanie</a>
+      <a href="#sprzet">Sprzęt</a>
+      <a href="#drobne" id="nav-extras" hidden>Drobne</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main id="tresc">
+    <section class="hero" id="gora">
+      <div class="hero-copy">
+        <p class="status" id="status"></p>
+        <h1 id="hero-name">MaciejH</h1>
+        <p class="tagline" id="tagline"></p>
+        <div class="about" id="about"></div>
+        <div class="hero-links" id="hero-links"></div>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/gb-label-bg.png" alt="Pixelartowy baner GB Label Maker">
+      </figure>
+    </section>
+
+    <section class="block" id="oprogramowanie">
+      <header class="block-head">
+        <p class="kicker">01</p>
+        <h2>Oprogramowanie</h2>
+      </header>
+      <div class="stack" id="software-list"></div>
+    </section>
+
+    <section class="block" id="sprzet">
+      <header class="block-head">
+        <p class="kicker">02</p>
+        <h2>Sprzęt muzyczny</h2>
+        <p class="block-lead">Instrumenty, zdjęcia i nagrania z prezentacji.</p>
+      </header>
+      <div class="stack" id="hardware-list"></div>
+    </section>
+
+    <section class="block" id="drobne" hidden>
+      <header class="block-head">
+        <p class="kicker">03</p>
+        <h2>Drobne rzeczy</h2>
+      </header>
+      <div class="stack" id="extras-list"></div>
+    </section>
+
+    <section class="contact" id="kontakt">
+      <p class="kicker">Kontakt</p>
+      <h2>Mail, itch.io i GitHub</h2>
+      <div class="hero-links" id="contact-links"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span id="foot-name">MaciejH</span>
+    <span>Portfolio</span>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" type="button" aria-label="Zamknij podgląd">×</button>
+    <img id="lightbox-image" alt="">
+  </div>
+
+  <script src="js/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

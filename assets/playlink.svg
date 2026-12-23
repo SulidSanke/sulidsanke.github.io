@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="PlayLink Patcher">
+  <rect width="960" height="540" fill="#161922"/>
+  <rect x="48" y="48" width="864" height="444" rx="28" fill="#1e2330" stroke="#3a4258" stroke-width="2"/>
+  <rect x="92" y="118" width="210" height="304" rx="28" fill="#0f1218" stroke="#6d7cff" stroke-width="4"/>
+  <rect x="118" y="150" width="158" height="220" rx="8" fill="#1a2030"/>
+  <circle cx="197" cy="392" r="10" fill="#6d7cff"/>
+  <path d="M360 270h88" stroke="#e0a24a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M430 246l36 24-36 24" fill="none" stroke="#e0a24a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="500" y="168" width="360" height="204" rx="18" fill="#0f1218" stroke="#e0a24a" stroke-width="4"/>
+  <rect x="528" y="196" width="304" height="124" rx="8" fill="#1a2030"/>
+  <rect x="620" y="332" width="120" height="16" rx="8" fill="#3a4258"/>
+  <text x="92" y="96" fill="#ece7dc" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">PlayLink Patcher</text>
+  <text x="92" y="470" fill="#a39b8c" font-family="Segoe UI, sans-serif" font-size="20">telefon jako pad · współczesny Android</text>
+</svg>
